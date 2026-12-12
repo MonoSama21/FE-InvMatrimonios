@@ -1,11 +1,11 @@
 [
   {
-    "id": "48727729597",
-    "runNumber": 260,
-    "tag": "@DailyTest",
+    "id": "48940922343",
+    "runNumber": 261,
+    "tag": "@WeekendTest",
     "ambiente": "certificacion",
-    "date": "2026-12-11T06:22:10Z",
-    "dateFormatted": "11/12/2026 06:22",
+    "date": "2026-12-12T06:19:42Z",
+    "dateFormatted": "12/12/2026 06:19",
     "total": 0,
     "passed": 0,
     "failed": 0,
@@ -16,7 +16,7 @@
     "commit": "e61dcc2c1987c705a28b73d4fc990d77a766700c",
     "commitShort": "e61dcc2",
     "actor": "MonoSama21",
-    "reportUrl": "https://MonoSama21.github.io/FE-InvMatrimonios/reports/48727729597",
-    "actionsUrl": "https://github.com/MonoSama21/FE-InvMatrimonios/actions/runs/48727729597"
+    "reportUrl": "https://MonoSama21.github.io/FE-InvMatrimonios/reports/48940922343",
+    "actionsUrl": "https://github.com/MonoSama21/FE-InvMatrimonios/actions/runs/48940922343"
   }
 ]
